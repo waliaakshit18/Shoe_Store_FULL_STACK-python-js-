@@ -1,0 +1,7 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+shoestore.db
+.idea/
+.DS_Store

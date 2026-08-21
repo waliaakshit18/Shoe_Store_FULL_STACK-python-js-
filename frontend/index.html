@@ -1,0 +1,38 @@
+<!--HTML-what exists, CSS- how it exists, js-what it does-->
+
+<!--eg- <button> in html puts a box in web page-->
+<!--    css- we cant set width and all-->
+<!--    js- we give function to the button like cliccking it does something-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<!--Info about page, not directly visible to use, like CSS <links> to icons or CSS- <style>-->
+<!--we need utf because at the end  machine understands 0,1 so we need to map words to numbers, through utf-8-->
+<!--whihc is universal way to encode all sets of languages,symbol and what not-->
+<head>
+    <meta charset="UTF-8">
+
+    <title>ShoeStore</title>
+</head>
+
+<!-- this is visible to user, <p> paragrapg, <button>,img-->
+<body>
+<h1>Shoe Store</h1>
+<h2>Products</h2>
+
+<!--type box for user to typoe in, type-text is okay, type-passwords hides the input inf ield, type email is naother eg-->
+<!--id is way of giving this element a name , no two element can be smae name-->
+<!--placeholder is text visible before we type-->
+<input type="text" id="searchBox" placeholder="Search products...">
+
+
+<div id="products"></div>
+<!--invisibel empty container, filled by js later-->
+
+
+<script src="script.js"></script>
+<!--# just telling to read from source is other file script.js-->
+
+</body>
+</html>
